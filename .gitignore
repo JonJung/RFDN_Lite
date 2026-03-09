@@ -1,0 +1,20 @@
+# 忽略 Python 自动生成的缓存
+__pycache__/
+*.py[cod]
+
+# 忽略虚拟环境
+.venv/
+venv/
+env/
+
+# 忽略本地环境变量文件（内含密钥）
+.env
+
+
+# 忽略 IDE 配置文件（可选）
+.idea/
+
+# 忽略数据文件和模型文件
+checkpoints/
+logs/
+DIV2K/
